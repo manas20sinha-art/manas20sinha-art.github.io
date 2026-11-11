@@ -152,6 +152,54 @@ html {
     text-decoration: underline;
 }
 
+/* LinkedIn link */
+#linkedIn {
+    text-align: center;
+    margin-top: 8px;
+    color: rgb(240, 230, 219);
+    font-size: large;
+    font-weight: 800;
+    font-family: Arial, Helvetica, sans-serif;
+    text-shadow: 0 0 4px #000, 0 2px 12px #000;
+}
+
+#linkedIn a {
+    color: rgb(240, 230, 219);
+    font-size: large;
+    font-weight: 800;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    text-shadow: 0 0 4px #000, 0 2px 12px #000;
+}
+
+#linkedIn a:hover {
+    text-decoration: underline;
+}
+
+/* THM link */
+#THM {
+    text-align: center;
+    margin-top: 8px;
+    color: rgb(240, 230, 219);
+    font-size: large;
+    font-weight: 800;
+    font-family: Arial, Helvetica, sans-serif;
+    text-shadow: 0 0 4px #000, 0 2px 12px #000;
+}
+
+#THM a {
+    color: rgb(240, 230, 219);
+    font-size: large;
+    font-weight: 800;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    text-shadow: 0 0 4px #000, 0 2px 12px #000;
+}
+
+#THM a:hover {
+    text-decoration: underline;
+}
+
 /* Fading dark grayish backdrop blur behind content */
 .content-wrapper {
     position: relative;
