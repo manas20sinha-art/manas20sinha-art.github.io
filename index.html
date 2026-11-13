@@ -1,130 +1,218 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manas Sinha — Tool Developer &amp; Network Security Student</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
     <div class="tabs">
         <a href="#intro">About</a>
-        <a href="#email">Contact</a>
         <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
     </div>
+
     <div class="content-wrapper">
         <div id="header">
             <h1 id="JTitle">Tool Developer | Network Security Student</h1>
         </div>
         <div id="intro">
-            <p>Manas Sinha here, a cybersecurity student, my area of expertise <br>lies in network
-                security. <br>I build tools that help parsing through complex network files a lot easier.
-                <br>I enjoy developing games and fun little projects that <br>find their place in nieche communities.
+            <p>Manas Sinha here, a cybersecurity student whose area of expertise <br>lies in network
+                security. <br>I build tools that make parsing through complex network files a lot easier.
+                <br>I enjoy developing games and fun little projects that <br>find their place in niche communities.
             </p>
-        </div>
-        <div id="email">
-            email: <a href="mailto:manas20sinha@gmail.com">manas20sinha [at] gmail [dot] com</a>
-        </div>
-        <div id="github">
-            github: <a href="https://github.com/manas20sinha-art" target="_blank"
-                rel="noopener noreferrer">manas20sinha-art</a>
-        </div>
-        <div id="linkedIn">
-            linkedIn: <a href="https://www.linkedin.com/in/manas-sinha-b0ttlecap" target="_blank"
-                rel="noopener noreferrer">manas-sinha-art</a>
-        </div>
-        <div id="THM">
-            THM: <a href="https://tryhackme.com/p/ManasSinha" target="_blank"
-                rel="noopener noreferrer">ManaSinha</a>
         </div>
     </div>
 
-    <!-- Future Projects Section -->
+    <!-- Projects Section -->
     <div id="projects" class="projects-section">
         <h2 class="section-title">Projects</h2>
         <div class="projects-grid">
-            <div class="project-card">
-                <div class="card-header">
-                    <span class="badge">Network Security</span>
-                    <span class="badge badge-accent">CLI Tool</span>
+            <a href="https://github.com/manas20sinha-art/Packet-Lens" target="_blank" rel="noopener noreferrer"
+                class="project-card project-card--linked" aria-label="Packet-Lens on GitHub">
+                <img src="gifs/packet-lens.gif" alt="Packet-Lens preview" class="project-gif">
+                <div class="project-gif-placeholder" aria-hidden="true">
+                    <span class="project-gif-placeholder-title">Packet-Lens</span>
+                    <span class="project-gif-placeholder-path">gifs/packet-lens.gif</span>
                 </div>
-                <h3 class="card-title">Packet-Lens</h3>
-                <p class="card-desc">A packet visualizing tool designed to make parsing through packets effortless at a glance. [DSK top version coming soon]</p>
-                <div class="card-footer">
-                    <span class="status-tag">Coming Soon</span>
+                <div class="card-overlay">
+                    <div>
+                        <div class="card-header">
+                            <span class="badge">Network Security</span>
+                            <span class="badge badge-accent">CLI Tool</span>
+                        </div>
+                        <h3 class="card-title">Packet-Lens</h3>
+                        <p class="card-desc">A packet visualizing tool designed to make parsing through packets effortless at a glance. [Desktop version in development]</p>
+                    </div>
+                    <div class="card-footer">
+                        <span class="repo-link-hint">GitHub &#8599;</span>
+                        <span class="status-tag">In Development</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://github.com/manas20sinha-art/Simple-password-generator" target="_blank" rel="noopener noreferrer"
+                class="project-card project-card--linked" aria-label="Password Manager on GitHub">
+                <img src="gifs/password-manager.gif" alt="Password Manager preview" class="project-gif">
+                <div class="project-gif-placeholder" aria-hidden="true">
+                    <span class="project-gif-placeholder-title">Password Manager</span>
+                    <span class="project-gif-placeholder-path">gifs/password-manager.gif</span>
+                </div>
+                <div class="card-overlay">
+                    <div>
+                        <div class="card-header">
+                            <span class="badge">Cryptography</span>
+                            <span class="badge badge-accent">Utility</span>
+                        </div>
+                        <h3 class="card-title">Password Manager</h3>
+                        <p class="card-desc">A simple password generator and manager to store and generate passkeys easily and safely.</p>
+                    </div>
+                    <div class="card-footer">
+                        <span class="repo-link-hint">GitHub &#8599;</span>
+                        <span class="status-tag">In Development</span>
+                    </div>
+                </div>
+            </a>
+
+            <div class="project-card" tabindex="0">
+                <img src="gifs/protocol-frame-decoder.gif" alt="Protocol Frame Decoder preview" class="project-gif">
+                <div class="project-gif-placeholder" aria-hidden="true">
+                    <span class="project-gif-placeholder-title">Protocol Frame Decoder</span>
+                    <span class="project-gif-placeholder-path">gifs/protocol-frame-decoder.gif</span>
+                </div>
+                <div class="card-overlay">
+                    <div>
+                        <div class="card-header">
+                            <span class="badge">Tool Dev</span>
+                            <span class="badge badge-accent">Web App</span>
+                        </div>
+                        <h3 class="card-title">Protocol Frame Decoder</h3>
+                        <p class="card-desc">Interactive web application for inspecting and visually decoding custom binary network payloads and legacy frames.</p>
+                    </div>
+                    <div class="card-footer">
+                        <span class="status-tag">In Development</span>
+                    </div>
                 </div>
             </div>
-            <div class="project-card">
-                <div class="card-header">
-                    <span class="badge">Cybersecurity</span>
-                    <span class="badge badge-accent">Analyzer</span>
+
+            <div class="project-card" tabindex="0">
+                <img src="gifs/topology-visualizer.gif" alt="Topology Visualizer preview" class="project-gif">
+                <div class="project-gif-placeholder" aria-hidden="true">
+                    <span class="project-gif-placeholder-title">Topology Visualizer</span>
+                    <span class="project-gif-placeholder-path">gifs/topology-visualizer.gif</span>
                 </div>
-                <h3 class="card-title">Threat Signature Detector</h3>
-                <p class="card-desc">Automated log analyzer and anomaly detection script for identifying malicious
-                    protocol patterns in real-time streams.</p>
-                <div class="card-footer">
-                    <span class="status-tag">Coming Soon</span>
-                </div>
-            </div>
-            <div class="project-card">
-                <div class="card-header">
-                    <span class="badge">Tool Dev</span>
-                    <span class="badge badge-accent">Web App</span>
-                </div>
-                <h3 class="card-title">Protocol Frame Decoder</h3>
-                <p class="card-desc">Interactive web application for inspecting and visual decoding of custom binary
-                    network payloads and legacy frames.</p>
-                <div class="card-footer">
-                    <span class="status-tag">In Development</span>
+                <div class="card-overlay">
+                    <div>
+                        <div class="card-header">
+                            <span class="badge">Network Security</span>
+                            <span class="badge badge-accent">Graphing</span>
+                        </div>
+                        <h3 class="card-title">Topology Visualizer</h3>
+                        <p class="card-desc">Web application for rendering complex network node graphs and analyzing active routing paths in real-time.</p>
+                    </div>
+                    <div class="card-footer">
+                        <span class="status-tag">Planned</span>
+                    </div>
                 </div>
             </div>
-            <div class="project-card">
-                <div class="card-header">
-                    <span class="badge">Network Security</span>
-                    <span class="badge badge-accent">Graphing</span>
+
+            <div class="project-card" tabindex="0">
+                <img src="gifs/log-payload-extractor.gif" alt="Log Payload Extractor preview" class="project-gif">
+                <div class="project-gif-placeholder" aria-hidden="true">
+                    <span class="project-gif-placeholder-title">Log Payload Extractor</span>
+                    <span class="project-gif-placeholder-path">gifs/log-payload-extractor.gif</span>
                 </div>
-                <h3 class="card-title">Topology Visualizer</h3>
-                <p class="card-desc">Web application for rendering complex network node graphs and analyzing active
-                    routing paths in real-time.</p>
-                <div class="card-footer">
-                    <span class="status-tag">Planned</span>
-                </div>
-            </div>
-            <div class="project-card">
-                <div class="card-header">
-                    <span class="badge">Python</span>
-                    <span class="badge badge-accent">Forensics</span>
-                </div>
-                <h3 class="card-title">Log Payload Extractor</h3>
-                <p class="card-desc">Python utility for automated payload extraction, decoding, and filtering from large
-                    Wireshark PCAP captures.</p>
-                <div class="card-footer">
-                    <span class="status-tag">Planned</span>
+                <div class="card-overlay">
+                    <div>
+                        <div class="card-header">
+                            <span class="badge">Python</span>
+                            <span class="badge badge-accent">Forensics</span>
+                        </div>
+                        <h3 class="card-title">Log Payload Extractor</h3>
+                        <p class="card-desc">Python utility for automated payload extraction, decoding, and filtering from large Wireshark PCAP captures.</p>
+                    </div>
+                    <div class="card-footer">
+                        <span class="status-tag">Planned</span>
+                    </div>
                 </div>
             </div>
-            <div class="project-card">
-                <div class="card-header">
-                    <span class="badge">Tool Dev</span>
-                    <span class="badge badge-accent">CLI Tool</span>
+
+            <div class="project-card" tabindex="0">
+                <img src="gifs/firewall-rule-tester.gif" alt="Firewall Rule Tester preview" class="project-gif">
+                <div class="project-gif-placeholder" aria-hidden="true">
+                    <span class="project-gif-placeholder-title">Firewall Rule Tester</span>
+                    <span class="project-gif-placeholder-path">gifs/firewall-rule-tester.gif</span>
                 </div>
-                <h3 class="card-title">Firewall Rule Tester</h3>
-                <p class="card-desc">Synthetic traffic generator and validator to test complex network security ACL
-                    rulesets prior to deployment.</p>
-                <div class="card-footer">
-                    <span class="status-tag">Planned</span>
+                <div class="card-overlay">
+                    <div>
+                        <div class="card-header">
+                            <span class="badge">Tool Dev</span>
+                            <span class="badge badge-accent">CLI Tool</span>
+                        </div>
+                        <h3 class="card-title">Firewall Rule Tester</h3>
+                        <p class="card-desc">Synthetic traffic generator and validator to test complex network security ACL rulesets prior to deployment.</p>
+                    </div>
+                    <div class="card-footer">
+                        <span class="status-tag">Planned</span>
+                    </div>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- Footer Section -->
-    <footer class="footer">
-        <p>Manas Sinha &bull; Cybersecurity &amp; Network Security Tool Developer</p>
+    <!-- Discrete Contact Footer Section -->
+    <footer id="contact" class="footer">
+        <p class="footer-name">Manas Sinha</p>
+        <p class="footer-role">Tool Developer &middot; Network Security Student</p>
+
+        <hr class="footer-divider">
+
+        <div class="footer-icons">
+            <button type="button" id="email" class="footer-icon-link" data-email="manas20sinha@gmail.com"
+                title="Copy email address" aria-label="Copy email address">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                    stroke-linecap="round" stroke-linejoin="round" class="footer-icon-svg" aria-hidden="true">
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+            </button>
+
+            <a href="https://github.com/manas20sinha-art" target="_blank" rel="noopener noreferrer"
+                class="footer-icon-link" title="GitHub" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                    stroke-linecap="round" stroke-linejoin="round" class="footer-icon-svg" aria-hidden="true">
+                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                    <path d="M9 18c-4.51 2-5-2-7-2" />
+                </svg>
+            </a>
+
+            <a href="https://www.linkedin.com/in/manas-sinha-b0ttlecap" target="_blank" rel="noopener noreferrer"
+                class="footer-icon-link" title="LinkedIn" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                    stroke-linecap="round" stroke-linejoin="round" class="footer-icon-svg" aria-hidden="true">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                    <rect width="4" height="12" x="2" y="9" />
+                    <circle cx="4" cy="4" r="2" />
+                </svg>
+            </a>
+
+            <a href="https://tryhackme.com/p/ManasSinha" target="_blank" rel="noopener noreferrer"
+                class="footer-icon-link" title="TryHackMe" aria-label="TryHackMe">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                    stroke-linecap="round" stroke-linejoin="round" class="footer-icon-svg" aria-hidden="true">
+                    <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+                </svg>
+            </a>
+        </div>
+
+        <p class="footer-copyright">&copy; 2026 Manas Sinha</p>
     </footer>
 
-    <div id="toast" class="toast">Email copied to clipboard!</div>
+    <div id="toast" class="toast" role="status" aria-live="polite">Email copied to clipboard!</div>
     <script src="javascript.js"></script>
-
-
 </body>
 
 </html>
